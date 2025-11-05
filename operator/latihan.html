@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latihan operator</title>
+</head>
+<body>
+    <script>
+        // latihan operator 
+        
+        // 1. buatkan program sudah membayar ujian (membayar = true) gunakan operator &&
+        // && 
+        var sudahmembayar = true;
+        var belummembayar = false;
+
+        //
+        if (sudahmembayar && false ) {
+            console.log("sudah membayar ujian")
+        }
+        else {
+            console.log("belum membayar ujian")
+        }
+         
+        // 2. buatkan program mendapatkan izin main game (memiliki email = true) gunakan operator ||
+        // || 
+        let memilikiEmail = true;       
+        let izinMain = false;  
+
+        //
+        if (memilikiEmail || false) {
+            console.log("Anda mendapatkan izin untuk main game!")
+        }
+        else {
+            console.log("Anda belum mendapatkan izin untuk main game.")
+        }
+
+        // 3. buatkan program menampilkan akses ditolak (login = false) gunakan operator !
+        // !
+        let login = false;
+        let notlogin = true;
+        //
+        if (!notlogin) {
+            console.log("Selamat datang! Anda sudah berhasil login.")
+        }
+        else {
+            console.log("Akses anda ditolak! Silakan login terlebih dahulu.") 
+        }
+    </script>
+</body>
+</html>
